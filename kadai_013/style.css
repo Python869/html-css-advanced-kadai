@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 16px;
+}
+
+p {
+    font-size: 14px;
+}
+
+/* ヘッダー */
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* PC用ナビゲーション */
+@media screen and (min-width: 768px) {
+    #nav-sp {
+        display: none;
+    }
+
+    #menu-sp {
+        display: none;
+    }
+
+    #nav-pc {
+        font-size: 14px;
+        padding-right: 20px;
+    }
+
+    #nav-pc a {
+        text-decoration: none;
+        color: #333;
+    }
+
+    #nav-pc li {
+        display: inline-block;
+        list-style: none;
+        padding: 0 10px;
+    }
+}
+
+/* SP用ナビゲーション */
+@media screen and (max-width: 767px) {
+    #nav-pc {
+        display: none;
+    }
+
+    #menu-sp {
+        float: right;
+        padding: 0;
+    }
+
+    #nav-sp {
+        background-color: #ce933e;
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        display: none;
+        z-index: 100;
+    }
+
+    #nav-sp ul {
+        padding-left: 0;
+    }
+
+    #nav-sp li {
+        list-style: none;
+    }
+
+    #close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    #logo-sp {
+        margin: 80px 0 30px 20px;
+    }
+
+    #nav-sp a {
+        display: block;
+    }
+
+    #nav-sp a:link {
+        color: #fff;
+    }
+
+    #nav-sp a:visited {
+        color: #fff;
+    }
+
+    #nav-sp a:hover {
+        color: #fff;
+    }
+
+    #nav-sp a:active {
+        color: #fff;
+    }
+
+    #nav-sp .menu {
+        text-decoration: none;
+        display: block;
+        margin: 0 20px;
+        height: 44px;
+        font-size: 16px;
+        background-image: url('images/arrow.png');
+        background-repeat: no-repeat;
+        background-position: right top;
+    }
+}
+
+/* メインビジュアル */
+#main-visual {
+    position: relative;
+}
+
+.main-image {
+    display: block;
+    width: 100%;
+}
